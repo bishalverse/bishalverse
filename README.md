@@ -28,7 +28,7 @@ A curious programmer and aspiring 🤖 AI Research Scientist | Interested in exp
 ---
 ## 🎯 Currently Focused On:
 
-- C++
+- C
 - Data Structure & Algorithm
 
 
